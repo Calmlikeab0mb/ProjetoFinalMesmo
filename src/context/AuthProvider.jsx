@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AuthContext } from './AuthContext';
-import api from '../services/api';
+import api from '../service/api';
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(() => JSON.parse(localStorage.getItem('user')) || null);

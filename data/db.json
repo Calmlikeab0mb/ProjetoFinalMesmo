@@ -1,1 +1,10 @@
-{"object":[]} 
+{"users":[
+    {
+        "id":"1",
+        "email":"lucas@email.com",
+        "password":"123456",
+        "name": "Lucas Ferreira"
+    }
+
+
+]} 

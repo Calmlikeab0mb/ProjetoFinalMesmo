@@ -1,13 +1,14 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-
+import { AuthProvider } from './context/AuthProvider';
+import { AppRoutes } from './routes/AppRoutes'
 import './index.css';
 
-import Login from './routes/Login/Login';
-import Home from './routes/Home/Home';
-import Motos from './routes/Motos/Motos';
-import Veiculos from './routes/Veiculos/Veiculos';
+import Login from './pages/Login/Login';
+import Home from './pages/Home/Home';
+import Motos from './pages/Motos/Motos';
+import Veiculos from './pages/Veiculos/Veiculos';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

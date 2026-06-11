@@ -1,20 +1,20 @@
-import { Routes, Route } from 'react-router-dom';
-
-import Login from './pages/Login/Login';
-import Home from './pages/Home/Home';
-import Motos from './pages/Motos/Motos';
-import Veiculos from './pages/Veiculos/Veiculos';
+import { Outlet } from "react-router-dom";
+import './App.css';
+import { Header } from "./components/Header/Header";
+import { Footer } from "./components/Footer/Footer";
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Login />} />
-      <Route path="/home" element={<Home />} />
-      <Route path="/motos" element={<Motos />} />
-      <Route path="/veiculos" element={<Veiculos />} />
-      <Route path="*" element={<Navigate to="/" />} />
-    </Routes>
-  );
+   <div className="App">
+    <header/>
+
+    <main>
+      <Outlet/>
+      </main>
+
+      <footer />
+      </div>
+        );
 }
 
 export default App;
